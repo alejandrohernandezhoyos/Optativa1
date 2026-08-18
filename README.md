@@ -1,2 +1,1 @@
-# Optativa1
-Laboratorio arduino 1
+https://velxio.dev/dairofranco/captulo-2-primer-programa-e-instalacin-del-ide-de-arduino
